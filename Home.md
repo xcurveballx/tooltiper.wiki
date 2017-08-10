@@ -70,7 +70,7 @@ $('a').toolTiper({
     tooltipOffset: 10 // 10 px
 });
 ````````
-* Tooltips intelligently choose its position around the element based on space available left/right/above/below the element.
+* Tooltips intelligently chooses its position around the element based on space available left/right/above/below the element.
 
 ## Feedback/suggestions ## 
 
