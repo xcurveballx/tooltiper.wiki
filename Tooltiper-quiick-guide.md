@@ -1,0 +1,69 @@
+# Tooltiper quiick guide  # 
+## Introduction ## 
+
+Hi! Tooltiper is just another simple tooltip jQuery plugin under the MIT license. In this quick guide you will read about its current status, features and see some examples of use.
+
+## General information ## 
+
+Tooltiper is a jQuery plugin, so in order to make it work [jQuery library](https://code.jquery.com/jquery/) (any version from 1.5.0 on) should be loaded first on the page. Then inside its ````````ready()```````` function Tooltiper can be called on selected elements. While Tooltiper hasn't been exhaustedly tested across all the browsers and platforms, I suppose, it is still quite safe to say that it works as long as jQuery library works. The customized styles you may apply to the tooltips are your concern as well.
+
+## Features and examples of use ##
+* Tooltiper can be called with default settings like this:
+````````
+$('a').toolTiper();
+````````
+
+* Tooltiper supports either plain text or html content inside tooltips. Please, note that as of now there is no way place AJAX calls or some fancy loaders inside:
+
+````````
+$('a').toolTiper({
+    tooltipType: 'text' // or 'html'
+});
+````````
+* A tooltip can be bound to either element or cursor:
+
+````````
+$('a').toolTiper({
+    tooltipBound: 'element' // or 'cursor'
+});
+````````
+* It is possible to set any class and choose any tag to be used for tooltips:
+
+````````
+$('a').toolTiper({
+    tooltipClass: "js-tooltiper",
+    tooltipElement: "span"
+});
+````````
+* It is possible to customize tooltips' styles. Note that an object containing css property-value pairs should be passed in:
+````````
+$('a').toolTiper({
+    tooltipCss: {"font-size": "15px", "color": "orange"}
+});
+````````
+* Control over speed and appearence/disappearence mode of tooltips:
+
+````````
+$('a').toolTiper({
+    tooltipAppearenceMode: 'fadeIn', // "show", "fadeIn" or "slideDown"
+    tooltipDisappearenceMode: 'fadeOut', // "hide", "fadeOut" or "slideUp"
+    tooltipShowSpeed: 'fast', // "fast", "normal" or "slow" or number of ms
+    tooltipHideSpeed: 'fast'
+});
+````````
+* Tooltiper is chainable. You can manipulate selected elements after you applied Tooltiper:
+
+````````
+$('a').toolTiper().on("click", function() { // some code });
+````````
+* You can define your own offset from element to tooltip too:
+````````
+$('a').toolTiper({
+    tooltipOffset: 10 // 10 px
+});
+````````
+* Tooltips intelligently choose its position around the element based on space available left/right/above/below the element.
+
+## Feedback/suggestions ## 
+
+That's all :) If you have improvements/suggestions, feel free to fork and then send me a pull request. If you want to give feedback or report an issue, leave comments/open issue.
