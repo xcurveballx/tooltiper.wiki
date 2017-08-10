@@ -53,10 +53,10 @@ $('a').toolTiper({
 
 ````````
 $('a').toolTiper({
-    tooltipAppearenceMode: 'fadeIn', // "show", "fadeIn" or "slideDown"
+    tooltipAppearenceMode: 'fadeIn',     // "show", "fadeIn" or "slideDown"
     tooltipDisappearenceMode: 'fadeOut', // "hide", "fadeOut" or "slideUp"
-    tooltipShowSpeed: 'fast', // "fast", "normal" or "slow" or number of ms
-    tooltipHideSpeed: 'fast'
+    tooltipShowSpeed: 'fast',            // "fast", "normal" or "slow" or number of ms
+    tooltipHideSpeed: 'fast'             // "fast", "normal" or "slow" or number of ms
 });
 ````````
 * Tooltiper is chainable. You can manipulate selected elements after you applied Tooltiper:
