@@ -12,9 +12,9 @@ Tooltiper is a jQuery plugin, so in order to make it work [jQuery library](https
 
 * Tooltip's content should be placed in universal title attribute of selected html element:
 
-`
+````````
 <a href="https://github.com/xcurveballx/tooltiper" title="Tooltiper - jQuery Plugin">Tooltiper</a>
-`
+````````
 
 * Tooltiper can be called with default settings like this:
 ````````
