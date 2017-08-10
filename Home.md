@@ -67,11 +67,11 @@ $('a').toolTiper().on("click", function() { // some code });
 * You can define your own offset from element to tooltip too:
 ````````
 $('a').toolTiper({
-    tooltipOffset: 10 // 10 px
+    tooltipOffset: 10 // 10px
 });
 ````````
 * Tooltips intelligently chooses its position around the element based on space available left/right/above/below the element.
 
 ## Feedback/suggestions ## 
 
-That's all :) If you have improvements/suggestions, feel free to fork and then send me a pull request. If you want to give feedback or report an issue, leave comments/open issue.
+That's all :) If you have improvements/suggestions, feel free to fork and then send me a pull request. If you want to give feedback or report an issue, leave comments/open issues.
