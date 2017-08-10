@@ -14,7 +14,7 @@ Tooltiper is a jQuery plugin, so in order to make it work [jQuery library](https
 $('a').toolTiper();
 ````````
 
-* Tooltiper supports either plain text or html content inside tooltips. Please, note that as of now there is no way place AJAX calls or some fancy loaders inside:
+* Tooltiper supports either plain text or html content inside tooltips. Please, note that as of now there is no way to place AJAX calls or some fancy loaders inside:
 
 ````````
 $('a').toolTiper({
