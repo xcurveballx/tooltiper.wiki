@@ -6,7 +6,7 @@ Hi! Tooltiper is just another simple tooltip jQuery plugin under the MIT license
 
 ## General information ## 
 
-Tooltiper is a jQuery plugin, so in order to make it work [jQuery library](https://code.jquery.com/jquery/) (any version from 1.5.0 on) should be loaded first on the page. Then inside its ````````ready()```````` function Tooltiper can be called on selected elements. While Tooltiper hasn't been exhaustedly tested across all the browsers and platforms, I suppose, it is still quite safe to say that it works as long as jQuery library works. The customized styles you may apply to the tooltips are your concern as well.
+Tooltiper is a jQuery plugin, so in order to make it work [jQuery library](https://code.jquery.com/jquery/) (any version from 1.5.0 on) should be loaded first on the page. Then load this plugin and inside jQuery's ````````ready()```````` function Tooltiper can be called on selected elements. While Tooltiper hasn't been exhaustedly tested across all the browsers and platforms, I suppose, it is still quite safe to say that it works as long as jQuery library works. The customized styles you may apply to the tooltips are your concern as well.
 
 ## Features and examples of use ##
 
