@@ -1,4 +1,3 @@
-# Tooltiper quick guide  # 
 ## Introduction ## 
 
 Hi! Tooltiper is just another simple tooltip jQuery plugin under the MIT license. In this quick guide you will read about its current status, features and see some examples of use.
